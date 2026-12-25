@@ -37,7 +37,7 @@ using namespace codal;
  * The underlying Nordic libraries that support BLE do not compile cleanly with the stringent GCC settings we employ
  * If we're compiling under GCC, then we suppress any warnings generated from this code (but not the rest of the DAL)
  * The ARM cc compiler is more tolerant. We don't test __GNUC__ here to detect GCC as ARMCC also typically sets this
- * as a compatability option, but does not support the options used...
+ * as a compatibility option, but does not support the options used...
  */
 extern "C" void btle_set_user_evt_handler(void (*func)(uint32_t));
 
@@ -66,7 +66,7 @@ NRF_SDH_SOC_OBSERVER( nrf52flash_soc_observer, 0, nvmc_event_handler, NULL);
  * Constructor.
  * Create a software abstraction of an NRF52FlashManager.
  *
- * @param startAddress The start of the memory region to use. All logival addresses start at this address.
+ * @param startAddress The start of the memory region to use. All logical addresses start at this address.
  * @param pageCount The number of pages to make available for use.
  * @param pageSize The size of a single FLASH page, in bytes.
  *
@@ -82,8 +82,8 @@ NRF52FlashManager::NRF52FlashManager(uint32_t startAddress, uint32_t pageCount, 
  * Reads a block of memory from non-volatile memory into RAM
  * 
  * @param dest The address in RAM in which to store the result of the read operation
- * @param address The logical address in non-voltile memory to read from
- * @param length The number 32-bit words to read.
+ * @param address The logical address in non-volatile memory to read from
+ * @param length The number of 32-bit words to read.
  */ 
 int
 NRF52FlashManager::read(uint32_t* dest, uint32_t address, uint32_t length)
@@ -95,7 +95,7 @@ NRF52FlashManager::read(uint32_t* dest, uint32_t address, uint32_t length)
 }
 
 /**
- * Writes data to the specified location in the USB file staorage area.
+ * Writes data to the specified location in the USB file storage area.
  * 
  * @param data a buffer containing the data to write
  * @param address the location to write to
@@ -126,7 +126,7 @@ NRF52FlashManager::write(uint32_t address, uint32_t *data, uint32_t length)
             system_timer_wait_ms(10);
         }
 
-        // Wait for SoftDevice to diable the write operation when it completes...
+        // Wait for SoftDevice to disable the write operation when it completes...
         while(!flash_op_complete);
     }
     else
@@ -175,7 +175,7 @@ NRF52FlashManager::erase(uint32_t page)
 
             system_timer_wait_ms(10);
         }
-        // Wait for SoftDevice to diable the write operation when it completes...
+        // Wait for SoftDevice to disable the write operation when it completes...
         while(!flash_op_complete);
     }
     else   

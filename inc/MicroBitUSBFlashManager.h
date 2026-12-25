@@ -183,13 +183,13 @@ class MicroBitUSBFlashManager : public CodalComponent, public NVMController
          * Reads a block of memory from non-volatile memory into RAM
          * 
          * @param dest The address in RAM in which to store the result of the read operation
-         * @param address The logical address in non-voltile memory to read from
-         * @param length The number 32-bit words to read.
+         * @param address The logical address in non-volatile memory to read from
+         * @param length The number of 32-bit words to read.
          */ 
         virtual int read(uint32_t* dest, uint32_t address, uint32_t length) override;
 
         /**
-         * Writes data to the specified location in the USB file staorage area.
+         * Writes data to the specified location in the USB file storage area.
          * 
          * @param data a buffer containing the data to write
          * @param address the location to write to
@@ -200,7 +200,7 @@ class MicroBitUSBFlashManager : public CodalComponent, public NVMController
         int write(uint32_t address, uint32_t *data, uint32_t length) override;
 
         /**
-         * Writes data to the specified location in the USB file staorage area.
+         * Writes data to the specified location in the USB file storage area.
          * 
          * @param data a buffer containing the data to write. Length MUST be 32-bit aligned.
          * @param address the location to write to
@@ -210,9 +210,9 @@ class MicroBitUSBFlashManager : public CodalComponent, public NVMController
         int write(ManagedBuffer data, uint32_t address);
 
         /**
-         * Flash Erase one or more physical blocks in the USB file staorage area.
+         * Flash Erase one or more physical blocks in the USB file storage area.
          * n.b. this method will perform an ERASE operation on all physical
-         * memory blocks that are are part of the specified region. 
+         * memory blocks that are part of the specified region. 
          *
          * If the specified region is not aligned to physical block boundaries as
          * defined by the disks geometry, areas in an overlapping block outside the given 

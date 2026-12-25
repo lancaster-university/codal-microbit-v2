@@ -185,7 +185,7 @@ void SoundOutputPin::update()
 }
 
 /**
-  * Backfill samples into the output buffer based on the currnet time, and the previously defined
+  * Backfill samples into the output buffer based on the current time, and the previously defined
   * frequency and volume settings.
   */
 void SoundOutputPin::updateOutputBuffer(bool all)

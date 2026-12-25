@@ -182,10 +182,10 @@ namespace codal
         void update();
 
         /**
-         * Backfill samples into the output buffer based on the currnet time, and the previously defined
+         * Backfill samples into the output buffer based on the current time, and the previously defined
          * frequency and volume settings.
          *
-         * @param all true if the entre buffer is to be filled, false to fill the nuffer to the current timepoint
+         * @param all true if the entire buffer is to be filled, false to fill the buffer to the current timepoint
          */
         void updateOutputBuffer(bool all = false);
     };

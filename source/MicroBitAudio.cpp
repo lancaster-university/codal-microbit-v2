@@ -76,18 +76,18 @@ MicroBitAudio::MicroBitAudio(NRF52Pin &pin, NRF52Pin &speaker, NRF52ADC &adc, NR
     //
     // This prevents any cases where the pipeline stages cause a connect() message to be emitted, which then auto-activates the mic.
 
-    //Initilise input splitter
+    //Initialise input splitter
     rawSplitter = new StreamSplitter(mic->output);
     rawSplitter->filterOn(&micEnabled);
 
-    //Initilise stream normalizer
+    //Initialise stream normalizer
     processor = new StreamNormalizer(*rawSplitter->createChannel(), 0.08f, true, DATASTREAM_FORMAT_8BIT_SIGNED, 10);
 
-    //Initilise level detector SPL and attach to splitter
+    //Initialise level detector SPL and attach to splitter
     //levelSPL = new LevelDetectorSPL(*rawSplitter->createChannel(), 85.0, 65.0, 16.0, 0, DEVICE_ID_MICROPHONE, false);
     levelSPL = new LevelDetectorSPL(*rawSplitter->createChannel(), 85.0, 65.0, 16.0, 35.0f, DEVICE_ID_SYSTEM_LEVEL_DETECTOR);
 
-    //Initilise stream splitter
+    //Initialise stream splitter
     splitter = new StreamSplitter(processor->output, DEVICE_ID_SPLITTER);
 
     // Create audio input channels

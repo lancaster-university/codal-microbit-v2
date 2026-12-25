@@ -46,7 +46,7 @@ class NRF52FlashManager : public NVMController
          * Constructor.
          * Create a software abstraction of an NRF52FlashManager.
          *
-         * @param startAddress The start of the memory region to use. All logival addresses start at this address.
+         * @param startAddress The start of the memory region to use. All logical addresses start at this address.
          * @param pageCount The number of pages to make available for use.
          * @param pageSize The size of a single FLASH page, in bytes.
          *
@@ -57,13 +57,13 @@ class NRF52FlashManager : public NVMController
          * Reads a block of memory from non-volatile memory into RAM
          * 
          * @param dest The address in RAM in which to store the result of the read operation
-         * @param address The logical address in non-voltile memory to read from
-         * @param length The number 32-bit words to read.
+         * @param address The logical address in non-volatile memory to read from
+         * @param length The number of 32-bit words to read.
          */ 
         virtual int read(uint32_t* dest, uint32_t address, uint32_t length) override;
 
         /**
-         * Writes data to the specified location in the USB file staorage area.
+         * Writes data to the specified location in the USB file storage area.
          * 
          * @param data a buffer containing the data to write
          * @param address the location to write to
