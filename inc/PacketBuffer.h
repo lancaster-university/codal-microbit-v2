@@ -89,7 +89,7 @@ namespace codal
          *
          * @param length The length of the buffer to create.
          *
-         * @param rssi The radio signal strength at the time this packet was recieved. Defaults to 0.
+         * @param rssi The radio signal strength at the time this packet was received. Defaults to 0.
          *
          * @code
          * uint8_t buf = {13,5,2};
@@ -118,7 +118,7 @@ namespace codal
          *
          * @param length The length of the buffer to create.
          *
-         * @param rssi The radio signal strength at the time this packet was recieved.
+         * @param rssi The radio signal strength at the time this packet was received.
          */
         void init(uint8_t *data, int length, int rssi);
 

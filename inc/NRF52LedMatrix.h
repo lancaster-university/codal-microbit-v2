@@ -51,7 +51,7 @@ namespace codal
     {
         uint8_t strobeRow;                      // The current row being displayed.
         uint8_t timeslots;                      // The total number of timeslots used by the driver (includes light sensing).
-        DisplayMode mode;                       // The currnet display mode being used.
+        DisplayMode mode;                       // The current display mode being used.
         bool enabled;                           // Whether or not the display is enabled.
         uint8_t rotation;                       // DisplayRotation
 

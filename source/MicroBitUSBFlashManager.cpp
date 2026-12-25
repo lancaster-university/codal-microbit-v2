@@ -278,7 +278,7 @@ int MicroBitUSBFlashManager::eraseConfig()
 }
 
 /**
- * Reads data from the specified location in the USB file staorage area.
+ * Reads data from the specified location in the USB file storage area.
  * 
  * @param address the logical address of the memory to read.
  * @param length the number of 32-bit words to read.
@@ -318,8 +318,8 @@ MicroBitUSBFlashManager::read(uint32_t address, uint32_t length)
  * Reads a block of memory from non-volatile memory into RAM
  * 
  * @param dest The address in RAM in which to store the result of the read operation
- * @param address The logical address in non-voltile memory to read from
- * @param length The number 32-bit words to read.
+ * @param address The logical address in non-volatile memory to read from
+ * @param length The number of 32-bit words to read.
  */ 
 int 
 MicroBitUSBFlashManager::read(uint32_t* dest, uint32_t address, uint32_t length)
@@ -334,7 +334,7 @@ MicroBitUSBFlashManager::read(uint32_t* dest, uint32_t address, uint32_t length)
 }
 
 /**
- * Writes data to the specified location in the USB file staorage area.
+ * Writes data to the specified location in the USB file storage area.
  * 
  * @param data a buffer containing the data to write
  * @param address the location to write to. Must be 32 bit aligned.
@@ -380,7 +380,7 @@ int MicroBitUSBFlashManager::write(uint32_t address, uint32_t *data, uint32_t le
 }
 
 /**
- * Writes data to the specified location in the USB file staorage area.
+ * Writes data to the specified location in the USB file storage area.
  * 
  * @param data a buffer containing the data to write. Length MUST be 32-bit aligned.
  * @param address the location to write to.
@@ -393,9 +393,9 @@ int MicroBitUSBFlashManager::write(ManagedBuffer data, uint32_t address)
 }
 
 /**
- * Flash Erase one or more physical blocks in the USB file staorage area.
+ * Flash Erase one or more physical blocks in the USB file storage area.
  * n.b. this method will perform an ERASE operation on all physical
- * memory blocks that are are part of the specified region. 
+ * memory blocks that are part of the specified region. 
  *
  * If the specified region is not aligned to physical block boundaries as
  * defined by the disks geometry, areas in an overlapping block outside the given 
@@ -503,7 +503,7 @@ MicroBitUSBFlashManager::erase(uint32_t page)
 uint32_t
 MicroBitUSBFlashManager::getFlashStart()
 {
-    // We index from logival address zero.
+    // We index from logical address zero.
     return 0;
     
 }

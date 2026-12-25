@@ -40,7 +40,7 @@ using namespace codal;
  * The underlying Nordic libraries that support BLE do not compile cleanly with the stringent GCC settings we employ
  * If we're compiling under GCC, then we suppress any warnings generated from this code (but not the rest of the DAL)
  * The ARM cc compiler is more tolerant. We don't test __GNUC__ here to detect GCC as ARMCC also typically sets this
- * as a compatability option, but does not support the options used...
+ * as a compatibility option, but does not support the options used...
  */
 //#if !defined(__arm)
 //#pragma GCC diagnostic ignored "-Wunused-function"
@@ -126,7 +126,7 @@ void MicroBitFlash::erase_page(uint32_t* pg_addr)
 
             system_timer_wait_ms(10);
         }
-        // Wait for SoftDevice to diable the write operation when it completes...
+        // Wait for SoftDevice to disable the write operation when it completes...
         while(!flash_op_complete);
     }
     else
@@ -172,7 +172,7 @@ void MicroBitFlash::flash_burn(uint32_t* addr, uint32_t* buffer, int size)
             system_timer_wait_ms(10);
         }
 
-        // Wait for SoftDevice to diable the write operation when it completes...
+        // Wait for SoftDevice to disable the write operation when it completes...
         while(!flash_op_complete);
     }
     else

@@ -28,7 +28,7 @@ DEALINGS IN THE SOFTWARE.
   * This allows reading and writing of regions within the memory map.
   *
   * This class maps the different regions used on the flash memory to allow
-  * a region to updated independently of the others AKA Partial Flashing.
+  * a region to be updated independently of the others AKA Partial Flashing.
 */
 
 #include "MicroBitConfig.h"
@@ -130,7 +130,7 @@ void MicroBitMemoryMap::findHashes()
                 pushRegion(Region(REGION_SD, 0x00, MICROBIT_APP_REGION_START, 0x00));  // Soft Device
 
                 // DAL
-                pushRegion(Region(REGION_CODAL, MICROBIT_APP_REGION_START, FLASH_PROGRAM_END, 0x00)); // micro:bit Device Abstractation Layer
+                pushRegion(Region(REGION_CODAL, MICROBIT_APP_REGION_START, FLASH_PROGRAM_END, 0x00)); // micro:bit Device Abstraction Layer
 
                 // PXT
                 // PXT will be on the start of the next page
@@ -169,7 +169,7 @@ void MicroBitMemoryMap::findHashes()
 
 /*
  * Function to process record from uPy build
- * @return MICROBIT_OK success, MICROBIT_INVALID_PARAM if the region.id is too great
+ * @return MICROBIT_OK success, MICROBIT_INVALID_PARAMETER if the region.id is too great
  */
 int MicroBitMemoryMap::processRecord(uint32_t *address) {
 

@@ -55,7 +55,7 @@ struct MicroBitNoInitMemoryRegion
   * This allows reading and writing of regions within the memory map.
   *
   * This class maps the different regions used on the flash memory to allow
-  * a region to updated independently of the others AKA Partial Flashing.
+  * a region to be updated independently of the others AKA Partial Flashing.
   */
 class MicroBitMemoryMap
 {
@@ -140,7 +140,7 @@ class MicroBitMemoryMap
     /**
      * Function to process records from uPy Build
      *
-     * @return MICROBIT_OK success, MICROBIT_INVALID_PARAM if the region.id is too great
+     * @return MICROBIT_OK success, MICROBIT_INVALID_PARAMETER if the region.id is too great
      */
     int processRecord(uint32_t *address);
 };

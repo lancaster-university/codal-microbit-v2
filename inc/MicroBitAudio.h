@@ -78,7 +78,7 @@ namespace codal
         bool pinEnabled;                        // State of on auxiliary output pin
         NRF52Pin *pin;                          // Auxiliary pin to route audio to
         NRF52Pin &speaker;                      // Primary pin for onboard speaker
-        SoundEmojiSynthesizer synth;            // Synthesizer used bfor SoundExpressions
+        SoundEmojiSynthesizer synth;            // Synthesizer used for SoundExpressions
         MixerChannel *soundExpressionChannel;   // Mixer channel associated with sound expression audio
         NRF52PWM *pwm;                          // PWM driver used for sound generation (mixer output)
         NRF52ADC &adc;                          // ADC from MicroBitConstructor
@@ -88,7 +88,7 @@ namespace codal
         int micDriverTimeout;
 
         public:
-        SoundExpressions soundExpressions;      // SoundExpression intepreter
+        SoundExpressions soundExpressions;      // SoundExpression interpreter
         SoundOutputPin   virtualOutputPin;      // Virtual PWM channel (backward compatibility).
 
         /**

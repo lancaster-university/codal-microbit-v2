@@ -58,7 +58,7 @@ const uint8_t EDDYSTONE_UID_FRAME_TYPE = 0x00;
  *
  * Configure and manage the micro:bit's Bluetooth Low Energy (BLE) stack.
  *
- * @param _storage an instance of MicroBitStorage used to persist sys attribute information. (This is required for compatability with iOS).
+ * @param _storage an instance of MicroBitStorage used to persist sys attribute information. (This is required for compatibility with iOS).
  *
  * @note The BLE stack *cannot*  be brought up in a static context (the software simply hangs or corrupts itself).
  * Hence, the init() member function should be used to initialise the BLE stack.
